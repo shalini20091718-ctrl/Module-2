@@ -29,11 +29,12 @@ if rev == num:
 else:
     print(num, "is not a palindrome")
 ## Output
+```
 121
 121 is a palindrome
 123
 123 is not a palindrome
-
+```
 ## Result
 Thus the Python program to check whether a given number is a palindrome using loops was written and executed successfully.
 
